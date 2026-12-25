@@ -29,3 +29,8 @@ No private conversations, user history, private API credentials, server configur
 
 **Contact:** via Upwork.
 
+
+
+### Evolution: NoRole (working title)
+
+Within three weeks of the original NEXUS project, the AI-assisted prototype shifted from a general assistant toward a minimalist, private PL/EN web app with a PWA design for voluntary self-reflection, not diagnosis. The newer build adds optional password-encrypted local history (off by default), quote search and encrypted import/export. Validation used 5,004 fictional messages, 27/27 browser regression checks and 11/11 landing-page checks. In an initial 20-scenario conversational adaptability evaluation, 16 passed and 4 partially passed, with no critical failures observed in that sample; targeted retests improved three of the partial cases. These are separate, scoped prototype evaluations, not production or clinical validation. The project is intended to be free to use, without advertising or collecting chat histories for the creator. No private conversations, code, deployment URL or provider-retention claims are disclosed.
