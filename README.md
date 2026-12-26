@@ -34,3 +34,15 @@ No private conversations, user history, private API credentials, server configur
 ### Evolution: NoRole (working title)
 
 Within three weeks of the original NEXUS project, the AI-assisted prototype shifted from a general assistant toward a minimalist, private PL/EN web app with a PWA design for voluntary self-reflection, not diagnosis. The newer build adds optional password-encrypted local history (off by default), quote search and encrypted import/export. Validation used 5,004 fictional messages, 27/27 browser regression checks and 11/11 landing-page checks. In an initial 20-scenario conversational adaptability evaluation, 16 passed and 4 partially passed, with no critical failures observed in that sample; targeted retests improved three of the partial cases. These are separate, scoped prototype evaluations, not production or clinical validation. The project is intended to be free to use, without advertising or collecting chat histories for the creator. No private conversations, code, deployment URL or provider-retention claims are disclosed.
+
+
+### NoRole 4.6 — private deployment and Android validation (25 December 2026)
+
+This milestone updates the earlier device-validation status above. The AI-assisted bilingual prototype is privately deployed; it is not publicly released. The current build retains optional encrypted local history, quote retrieval, encrypted import/export, explicit consent before sending text to the model, and controlled request limits.
+
+- **63/63 technical checks** passed using synthetic fixtures and mocked model calls (49 regression checks and 14 reflection scenarios).
+- **3/3 targeted real-model retests** passed manual review against the specified criteria for distinguishing thoughts, assumptions and actions, including actual interpersonal impact. These are narrow retests on fictional input, not a general model benchmark.
+- **Physical Android verification:** Chrome and installed standalone PWA on a Redmi device. Secure context, responsive layout, manifest/icons, API availability and rejection of a synthetic request without consent were checked. No real AI call was made in the mobile technical checks.
+- iOS, independent-user testing, broader safety and privacy review, and a public rollout remain pending.
+
+The original NEXUS materials above are kept as historical project evidence. No private conversations, credentials, deployment address, or production source code are published.
