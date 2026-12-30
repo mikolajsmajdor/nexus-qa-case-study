@@ -46,3 +46,14 @@ This milestone updates the earlier device-validation status above. The AI-assist
 - iOS, independent-user testing, broader safety and privacy review, and a public rollout remain pending.
 
 The original NEXUS materials above are kept as historical project evidence. No private conversations, credentials, deployment address, or production source code are published.
+
+
+### NoRole 4.44 — offline QA milestone (30 December 2026)
+
+The latest candidate is an offline test build, separate from the private deployed prototype. I refined requirement and acceptance criteria around conversational adaptability, user autonomy, privacy and handling sensitive situations, using fictional examples and preliminary external feedback.
+
+- 34 fictional scenario contrasts reviewed (17 local and 17 mock).
+- 17 regression suites and four implemented corrections in the offline candidate.
+- 25 further semantic evaluation scenarios prepared for subsequent testing.
+
+These are scoped local and simulated checks; they do not establish live-model performance for this candidate, clinical effectiveness, or independent privacy/security approval. Real-model validation and broader device and independent-user review remain pending. Production was not changed and there is no public conversational release. Historical test results above refer to earlier builds.
